@@ -2,112 +2,112 @@
   "tournament": "Hero World Challenge",
   "tournamentId": "R2026478",
   "source": "https://www.pgatour.com/leaderboard",
-  "updatedUtc": "2026-12-05T02:41:45.353763Z",
+  "updatedUtc": "2026-12-05T20:16:32.749566Z",
   "players": [
     {
       "position": "1",
-      "player": "Scottie Scheffler",
-      "toPar": "-10",
-      "thru": "F",
-      "today": "-5"
+      "player": "Cameron Young",
+      "toPar": "-14",
+      "thru": "14",
+      "today": "-9"
     },
     {
       "position": "2",
-      "player": "Xander Schauffele",
-      "toPar": "-9",
-      "thru": "F",
+      "player": "Scottie Scheffler",
+      "toPar": "-13",
+      "thru": "10",
       "today": "-3"
     },
     {
-      "position": "3",
-      "player": "J.J. Spaun",
-      "toPar": "-8",
-      "thru": "F",
+      "position": "T3",
+      "player": "Sam Burns",
+      "toPar": "-12",
+      "thru": "14",
       "today": "-6"
     },
     {
-      "position": "4",
-      "player": "Matt Fitzpatrick",
-      "toPar": "-7",
-      "thru": "F",
-      "today": "E"
-    },
-    {
-      "position": "T5",
-      "player": "Hideki Matsuyama",
-      "toPar": "-6",
-      "thru": "F",
+      "position": "T3",
+      "player": "Xander Schauffele",
+      "toPar": "-12",
+      "thru": "10",
       "today": "-3"
     },
     {
-      "position": "T5",
-      "player": "Si Woo Kim",
-      "toPar": "-6",
-      "thru": "F",
+      "position": "5",
+      "player": "Matt Fitzpatrick",
+      "toPar": "-11",
+      "thru": "11",
       "today": "-4"
     },
     {
-      "position": "T5",
-      "player": "Sam Burns",
-      "toPar": "-6",
-      "thru": "F",
-      "today": "-1"
+      "position": "6",
+      "player": "J.J. Spaun",
+      "toPar": "-10",
+      "thru": "11",
+      "today": "-2"
+    },
+    {
+      "position": "7",
+      "player": "Si Woo Kim",
+      "toPar": "-9",
+      "thru": "12",
+      "today": "-3"
+    },
+    {
+      "position": "T8",
+      "player": "Ryan Gerard",
+      "toPar": "-8",
+      "thru": "15",
+      "today": "-5"
     },
     {
       "position": "T8",
       "player": "Jacob Bridgeman",
-      "toPar": "-5",
-      "thru": "F",
-      "today": "-7"
+      "toPar": "-8",
+      "thru": "14",
+      "today": "-3"
     },
     {
-      "position": "T8",
-      "player": "Sepp Straka",
-      "toPar": "-5",
-      "thru": "F",
+      "position": "10",
+      "player": "Michael Brennan",
+      "toPar": "-7",
+      "thru": "17",
       "today": "-4"
     },
     {
-      "position": "T8",
-      "player": "Cameron Young",
-      "toPar": "-5",
-      "thru": "F",
-      "today": "-3"
+      "position": "11",
+      "player": "Hideki Matsuyama",
+      "toPar": "-6",
+      "thru": "12",
+      "today": "E"
     },
     {
-      "position": "T11",
-      "player": "Keegan Bradley",
-      "toPar": "-3",
-      "thru": "F",
-      "today": "-2"
-    },
-    {
-      "position": "T11",
-      "player": "Ryan Gerard",
-      "toPar": "-3",
-      "thru": "F",
-      "today": "-2"
-    },
-    {
-      "position": "T11",
-      "player": "Michael Brennan",
-      "toPar": "-3",
-      "thru": "F",
-      "today": "+1"
-    },
-    {
-      "position": "14",
+      "position": "T12",
       "player": "Rickie Fowler",
-      "toPar": "-2",
-      "thru": "F",
-      "today": "+2"
+      "toPar": "-5",
+      "thru": "16",
+      "today": "-3"
     },
     {
-      "position": "T15",
-      "player": "Akshay Bhatia",
-      "toPar": "-1",
+      "position": "T12",
+      "player": "Keegan Bradley",
+      "toPar": "-5",
+      "thru": "15",
+      "today": "-2"
+    },
+    {
+      "position": "T14",
+      "player": "Tom Kim",
+      "toPar": "-4",
       "thru": "F",
-      "today": "-3"
+      "today": "-6"
+    },
+    {
+      "position": "T14",
+      "player": "Sepp Straka",
+      "toPar": "-4",
+      "thru": "14",
+      "today": "+1"
     }
   ]
 }
