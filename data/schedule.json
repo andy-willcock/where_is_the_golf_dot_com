@@ -1,5 +1,5 @@
 {
-  "lastUpdatedUtc": "2026-12-08T04:25:40.321000Z",
+  "lastUpdatedUtc": "2026-12-11T04:28:04.742960Z",
   "tournament": {
     "name": "Grant Thornton Invitational",
     "course": "",
@@ -23,7 +23,7 @@
     },
     {
       "id": "coverage-2",
-      "round": "Final Round",
+      "round": "Round 2",
       "provider": "Golf Channel",
       "feed": "Full Telecast",
       "type": "tv",
@@ -59,7 +59,7 @@
     },
     {
       "id": "coverage-5",
-      "round": "Final Round",
+      "round": "Round 3",
       "provider": "Golf Channel",
       "feed": "Full Telecast",
       "type": "tv",
@@ -71,7 +71,7 @@
     },
     {
       "id": "coverage-6",
-      "round": "Final Round",
+      "round": "Round 3",
       "provider": "NBC",
       "feed": "Full Telecast",
       "type": "tv",
@@ -83,7 +83,7 @@
     },
     {
       "id": "coverage-7",
-      "round": "Final Round",
+      "round": "Round 3",
       "provider": "Peacock",
       "feed": "Full Telecast\n\u00a9 2026 PGA Tour INC. All rights reserved. | 1 PGA TOUR Blvd., Ponte Vedra Beach, FL 32082 |\nTERMS OF SERVICE\n|\nCONTACT US",
       "type": "streaming",
@@ -96,7 +96,9 @@
   ],
   "collection": {
     "score": 91,
-    "warnings": [],
+    "warnings": [
+      "Final-round coverage was not found."
+    ],
     "sources": [
       {
         "url": "https://pgatourmedia.pgatourhq.com/broadcast-schedule",
